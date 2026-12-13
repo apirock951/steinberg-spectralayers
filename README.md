@@ -123,3 +123,4 @@ Yes, it can host ARA2 in compatible DAWs on Windows, letting you edit spectrally
 Steinberg, Spectralayers, and Cubase are trademarks of Steinberg Media Technologies GmbH. Windows is a trademark of Microsoft Corporation. All other product names belong to their respective owners. This page is informational and not affiliated with or endorsed by Steinberg.
 
 <!-- m:650c8fb80f -->
+
